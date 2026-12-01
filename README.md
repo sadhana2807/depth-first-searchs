@@ -1,6 +1,6 @@
 <h1>ExpNo 2 : Implement Depth First Search Traversal of a Graph</h1> 
-<h3>Name: </h3>
-<h3>Register Number:     </h3>
+<h3>Name: Sadhana K </h3>
+<h3>Register Number: 212225240128    </h3>
 <H3>Aim:</H3>
 <p> To Implement Depth First Search Traversal of a Graph using Python 3.</p>
 <h3>Theory:</h3>
@@ -55,6 +55,37 @@ Now, the Stack becomes empty, which means we have visited all the nodes, and our
 </ol></B>
 
 <hr>
+
+## Program :
+```python
+from collections import defaultdict
+
+def dfs(graph, start, visited, path):
+    path.append(start)
+    visited[start] = True
+
+    for neighbour in graph[start]:
+        if not visited[neighbour]:
+            dfs(graph, neighbour, visited, path)
+
+    return path
+
+graph = defaultdict(list)
+
+n, e = map(int, input().split())
+
+for i in range(e):
+    u, v = input().split()
+    graph[u].append(v)
+    graph[v].append(u)
+
+start = "A"
+visited = defaultdict(bool)
+path = []
+
+traversedpath = dfs(graph, start, visited, path)
+print(traversedpath)
+```
 <h3>Sample Input</h3>
 <hr>
 8 9 <BR>
@@ -89,6 +120,11 @@ F H <BR>
 ['0', '1', '2', '3', '4']
 
 <hr>
+## Output :
+<img width="625" height="572" alt="image" src="https://github.com/user-attachments/assets/bfa56533-abf6-454b-9155-991ad98b49e4" />
+
+<img width="582" height="427" alt="image" src="https://github.com/user-attachments/assets/13ebdf14-b308-4fc0-bae4-f404264829da" />
+
 <h3>Result:</h3>
 <hr>
 <p>Thus,a Graph was constructed and implementation of Depth First Search for the same graph was done successfully.</p>
