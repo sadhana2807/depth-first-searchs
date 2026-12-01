@@ -120,8 +120,12 @@ F H <BR>
 ['0', '1', '2', '3', '4']
 
 <hr>
+
 ## Output :
+
+
 <img width="625" height="572" alt="image" src="https://github.com/user-attachments/assets/bfa56533-abf6-454b-9155-991ad98b49e4" />
+
 
 <img width="582" height="427" alt="image" src="https://github.com/user-attachments/assets/13ebdf14-b308-4fc0-bae4-f404264829da" />
 
